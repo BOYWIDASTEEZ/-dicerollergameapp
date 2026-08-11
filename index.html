@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Dice Roller</title>
+        <link rel="stylesheet" href="CSS/style.css">
+        <link rel="stylesheet" href="CSS/animation.css">
+        <link rel="stylesheet" href="CSS/dice-cube-pip.css">
+        <link rel="stylesheet" href="CSS/responsive.css">
+    </head>
+    <body>
+        <main>
+            <section class="welcome-section" id="js-welcome-section">
+                <h2>✨ Welcome to ✨</h2>
+                <div class="header-container">
+                    <h1 class="header-tag">
+                        <span class="dice">Dice</span>
+                        <span class="roller">Roller</span>
+                    </h1>
+                </div>
+                <p class="second-text">
+                    Roll some dice, test your luck
+                    <br>
+                    and keep track of your history!
+                </p>
+                <img class="dice-img" src="assests/Dice.png" alt="Dice Image">
+                <button class="play-btn" id="js-play-btn">
+                    <span>▶</span>
+                    Play Game
+                </button>
+                <div class="feature-section">
+                    <div class="feature-card">
+                        <span>
+                            🎲
+                        </span>
+                        <p>
+                            Roll dice
+                            <br>
+                            <span> Roll two dice</span>
+                        </p>
+                    </div>
+                    <div class="feature-card">
+                        <span>
+                            📊
+                        </span>
+                        <p>
+                            Track history
+                            <br>
+                            <span>View past rolls</span>
+                        </p>
+                    </div>
+                    <div class="feature-card">
+                        <span>
+                            🏆
+                        </span>
+                        <p>
+                            Have fun
+                            <br>
+                            <span>Enjoy the game</span>
+                        </p>
+                    </div>
+                </div>
+            </section>
+            <section class="game-section" id="js-game-section">
+                <div class="header-container">
+                    <h1 class="header-tag">
+                        <span class="dice">Dice</span>
+                        <span class="roller">Roller</span>
+                    </h1>
+                    <span></span>
+                </div>
+                <button class="dice-toggle-btn" id="js-dice-toggle-btn" title="Toggle between single and double dice">
+                    🎲🎲
+                </button>
+                <!---------- Single Dice -------->
+                <div class="dice-cube-wrapper" id="js-dice-cube-wrapper">
+                    <div class="dice-shadow" id="js-dice-shadow"></div>
+                    <div class="dice-cube" id="js-dice-cube">
+                        <div class="face face-front one">
+                            <span class="pip"></span>
+                        </div>
+                        <div class="face face-back two">
+                            <span class="pip"></span>
+                            <span class="pip"></span>
+                        </div>
+                        <div class="face face-top three">
+                            <span class="pip"></span>
+                            <span class="pip"></span>
+                            <span class="pip"></span>
+                        </div>
+                        <div class="face face-bottom four">
+                            <span class="pip"></span>
+                            <span class="pip"></span>
+                            <span class="pip"></span>
+                            <span class="pip"></span>
+                        </div>
+                        <div class="face face-left five">
+                            <span class="pip"></span>
+                            <span class="pip"></span>
+                            <span class="pip"></span>
+                            <span class="pip"></span>
+                            <span class="pip"></span>
+                        </div>
+                        <div class="face face-right six">
+                            <span class="pip"></span>
+                            <span class="pip"></span>
+                            <span class="pip"></span>
+                            <span class="pip"></span>
+                            <span class="pip"></span>
+                            <span class="pip"></span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Double Dice -->
+                <div class="wrapper-two" id="js-wrapper-two">
+                    <div class="dice-cube-wrapper dice-cube-wrapper-one" id="js-dice-cube-wrapper-one">
+                        <div class="dice-shadow"></div>
+                        <div class="dice-cube" id="js-dice-cube-one">
+                            <div class="face face-front one">
+                                <span class="pip"></span>
+                            </div>
+                            <div class="face face-back two">
+                                <span class="pip"></span>
+                                <span class="pip"></span>
+                            </div>
+                            <div class="face face-top three">
+                                <span class="pip"></span>
+                                <span class="pip"></span>
+                                <span class="pip"></span>
+                            </div>
+                            <div class="face face-bottom four">
+                                <span class="pip"></span>
+                                <span class="pip"></span>
+                                <span class="pip"></span>
+                                <span class="pip"></span>
+                            </div>
+                            <div class="face face-left five">
+                                <span class="pip"></span>
+                                <span class="pip"></span>
+                                <span class="pip"></span>
+                                <span class="pip"></span>
+                                <span class="pip"></span>
+                            </div>
+                            <div class="face face-right six">
+                                <span class="pip"></span>
+                                <span class="pip"></span>
+                                <span class="pip"></span>
+                                <span class="pip"></span>
+                                <span class="pip"></span>
+                                <span class="pip"></span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- second Dice -->
+                    <div class="dice-cube-wrapper dice-cube-wrapper-two" id="js-dice-cube-wrapper-two">
+                        <div class="dice-shadow"></div>
+                        <div class="dice-cube" id="js-dice-cube-two">
+                            <div class="face face-front one">
+                                <span class="pip"></span>
+                            </div>
+                            <div class="face face-back two">
+                                <span class="pip"></span>
+                                <span class="pip"></span>
+                            </div>
+                            <div class="face face-top three">
+                                <span class="pip"></span>
+                                <span class="pip"></span>
+                                <span class="pip"></span>
+                            </div>
+                            <div class="face face-bottom four">
+                                <span class="pip"></span>
+                                <span class="pip"></span>
+                                <span class="pip"></span>
+                                <span class="pip"></span>
+                            </div>
+                            <div class="face face-left five">
+                                <span class="pip"></span>
+                                <span class="pip"></span>
+                                <span class="pip"></span>
+                                <span class="pip"></span>
+                                <span class="pip"></span>
+                            </div>
+                            <div class="face face-right six">
+                                <span class="pip"></span>
+                                <span class="pip"></span>
+                                <span class="pip"></span>
+                                <span class="pip"></span>
+                                <span class="pip"></span>
+                                <span class="pip"></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="result-section">
+                    <div class="result-counter" id="js-result-counter">
+                        <span class="roll">Roll:</span>
+                        <span class="result-num" id="js-result-num">-</span>
+                    </div>
+                    <div class="result-counter-two" id="js-result-counter-two">
+                        <div class="die-section">
+                            <p>You rolled</p>
+                            <div class="result-num-two">
+                                <span class="die-one" id="js-die-one">-</span>
+                                <span class="line"></span>
+                                <span class="die-two" id="js-die-two">-</span>
+                            </div>
+                        </div>
+                        <div class="total-section">
+                            <p>Total</p>
+                            <span class="total-number" id="js-total-number">-</span>
+                        </div>
+                    </div>
+                </div>
+                <button class="roll-btn" id="js-roll-btn">
+                    <span>🎲</span>
+                    <span>Roll Dice</span>
+                </button>
+                <div class="history-section">
+                    <div class="history-text-box">
+                        <span></span>
+                        <p>History</p>
+                        <span></span>
+                    </div>
+                    <div class="history-boxes" id="js-history-boxes">
+                        <p>No rolls yet</p>
+                    </div>
+                    <div class="history-boxes-two" id="js-history-boxes-two">
+                        <p>No rolls yet</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <script src="script.js"></script>
+    </body>
+</html>

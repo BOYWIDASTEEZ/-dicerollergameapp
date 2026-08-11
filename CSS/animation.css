@@ -1,0 +1,289 @@
+.dice-cube-wrapper-two.dice-falling {
+  animation: diceFallBounceTwo 1.55s cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+
+.dice-cube-wrapper-one .dice-shadow,
+.dice-cube-wrapper-two .dice-shadow {
+  position: absolute;
+
+  left: 50%;
+  bottom: 18px;
+
+  width: 55px;
+  height: 14px;
+
+  transform: translateX(-50%) scale(0.45);
+
+  background: rgba(0, 0, 0, 0.45);
+
+  border-radius: 50%;
+
+  filter: blur(6px);
+
+  opacity: 0.25;
+
+  pointer-events: none;
+}
+
+/* Die 1 shadow */
+
+.dice-cube-wrapper-one.dice-falling .dice-shadow {
+  animation: shadowOne 1.4s ease-out;
+}
+
+/* Die 2 shadow */
+
+.dice-cube-wrapper-two.dice-falling .dice-shadow {
+  animation: shadowTwo 1.55s ease-out;
+}
+
+.face-front {
+  transform: translateZ(30px);
+}
+
+.face-back {
+  transform: rotateY(180deg) translateZ(30px);
+}
+
+.face-right {
+  transform: rotateY(90deg) translateZ(30px);
+}
+
+.face-left {
+  transform: rotateY(-90deg) translateZ(30px);
+}
+
+.face-top {
+  transform: rotateX(90deg) translateZ(30px);
+}
+
+.face-bottom {
+  transform: rotateX(-90deg) translateZ(30px);
+}
+
+/* Fall → impact → bounce → smaller bounce → settle */
+@keyframes diceFallBounce {
+  /* Start in the air */
+  0% {
+    transform: translateY(-180px);
+  }
+
+  /* Fall */
+  42% {
+    transform: translateY(0);
+  }
+
+  /* First big bounce */
+  55% {
+    transform: translateY(-65px);
+  }
+
+  /* Hit again */
+  68% {
+    transform: translateY(0);
+  }
+
+  /* Smaller bounce */
+  78% {
+    transform: translateY(-28px);
+  }
+
+  /* Hit again */
+  87% {
+    transform: translateY(0);
+  }
+
+  /* Tiny final bounce */
+  94% {
+    transform: translateY(-8px);
+  }
+
+  /* Settle */
+  100% {
+    transform: translateY(0);
+  }
+}
+
+@keyframes diceShadow {
+  /* Die starts high → tiny shadow */
+  0% {
+    transform: translateX(-50%) scale(0.35);
+    opacity: 0.15;
+  }
+
+  /* Approaching ground */
+  42% {
+    transform: translateX(-50%) scale(1);
+    opacity: 0.5;
+  }
+
+  /* Die bounces upward */
+  55% {
+    transform: translateX(-50%) scale(0.5);
+    opacity: 0.2;
+  }
+
+  /* First landing */
+  68% {
+    transform: translateX(-50%) scale(0.95);
+    opacity: 0.45;
+  }
+
+  /* Small bounce */
+  78% {
+    transform: translateX(-50%) scale(0.65);
+    opacity: 0.25;
+  }
+
+  /* Second landing */
+  87% {
+    transform: translateX(-50%) scale(0.9);
+    opacity: 0.4;
+  }
+
+  /* Tiny bounce */
+  94% {
+    transform: translateX(-50%) scale(0.75);
+    opacity: 0.3;
+  }
+
+  /* Settled */
+  100% {
+    transform: translateX(-50%) scale(1);
+    opacity: 0.45;
+  }
+}
+
+@keyframes impactWave {
+  0% {
+    transform: translateX(-50%) scale(0.2);
+    opacity: 0.7;
+  }
+
+  100% {
+    transform: translateX(-50%) scale(1.5);
+    opacity: 0;
+  }
+}
+
+/* =========================
+   DIE TWO
+========================= */
+
+@keyframes diceFallBounceTwo {
+  0% {
+    transform: translateY(-210px);
+  }
+
+  42% {
+    transform: translateY(0);
+  }
+
+  55% {
+    transform: translateY(-72px);
+  }
+
+  68% {
+    transform: translateY(0);
+  }
+
+  78% {
+    transform: translateY(-30px);
+  }
+
+  87% {
+    transform: translateY(0);
+  }
+
+  94% {
+    transform: translateY(-9px);
+  }
+
+  100% {
+    transform: translateY(0);
+  }
+}
+
+@keyframes shadowOne {
+  0% {
+    transform: translateX(-50%) scale(0.35);
+    opacity: 0.15;
+  }
+
+  42% {
+    transform: translateX(-50%) scale(1);
+    opacity: 0.5;
+  }
+
+  55% {
+    transform: translateX(-50%) scale(0.5);
+    opacity: 0.2;
+  }
+
+  68% {
+    transform: translateX(-50%) scale(0.95);
+    opacity: 0.45;
+  }
+
+  78% {
+    transform: translateX(-50%) scale(0.65);
+    opacity: 0.25;
+  }
+
+  87% {
+    transform: translateX(-50%) scale(0.9);
+    opacity: 0.4;
+  }
+
+  94% {
+    transform: translateX(-50%) scale(0.75);
+    opacity: 0.3;
+  }
+
+  100% {
+    transform: translateX(-50%) scale(1);
+    opacity: 0.45;
+  }
+}
+
+@keyframes shadowTwo {
+  0% {
+    transform: translateX(-50%) scale(0.3);
+    opacity: 0.1;
+  }
+
+  42% {
+    transform: translateX(-50%) scale(1);
+    opacity: 0.5;
+  }
+
+  55% {
+    transform: translateX(-50%) scale(0.45);
+    opacity: 0.18;
+  }
+
+  68% {
+    transform: translateX(-50%) scale(0.95);
+    opacity: 0.45;
+  }
+
+  78% {
+    transform: translateX(-50%) scale(0.6);
+    opacity: 0.23;
+  }
+
+  87% {
+    transform: translateX(-50%) scale(0.88);
+    opacity: 0.38;
+  }
+
+  94% {
+    transform: translateX(-50%) scale(0.7);
+    opacity: 0.28;
+  }
+
+  100% {
+    transform: translateX(-50%) scale(1);
+    opacity: 0.45;
+  }
+}

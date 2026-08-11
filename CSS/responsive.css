@@ -1,0 +1,481 @@
+/* =========================================================
+   RESPONSIVE DESIGN
+   ========================================================= */
+
+/* =========================================================
+   TABLETS / SMALL LAPTOPS
+   769px - 1024px
+   ========================================================= */
+
+@media (max-width: 1024px) {
+  .game-section {
+    width: calc(100% - 40px);
+    max-width: 850px;
+  }
+
+  .header-tag {
+    font-size: 3.5rem;
+  }
+
+  .feature-section {
+    gap: 40px;
+  }
+
+  .play-btn {
+    width: 38%;
+  }
+
+  .roll-btn {
+    width: 45%;
+  }
+
+  .result-counter-two {
+    width: 65%;
+  }
+
+  .wrapper-two {
+    gap: 55px;
+  }
+}
+
+/* =========================================================
+   TABLETS / LARGE PHONES
+   481px - 768px
+   ========================================================= */
+
+@media (max-width: 768px) {
+  main {
+    padding: 20px;
+  }
+
+  .game-section {
+    width: 100%;
+    margin: 30px auto;
+    padding: 24px 18px;
+    border-radius: 22px;
+  }
+
+  /* -------------------------
+     HEADER
+     ------------------------- */
+
+  .header-tag {
+    font-size: 3rem;
+    text-align: center;
+  }
+
+  .second-text {
+    font-size: 0.9rem;
+  }
+
+  /* -------------------------
+     WELCOME SECTION
+     ------------------------- */
+
+  .dice-img {
+    width: 50%;
+    height: auto;
+  }
+
+  .play-btn {
+    width: 55%;
+    font-size: 1.15rem;
+  }
+
+  .feature-section {
+    gap: 25px;
+  }
+
+  /* -------------------------
+     GAME CONTROLS
+     ------------------------- */
+
+  .dice-toggle-btn {
+    top: 15px;
+    right: 15px;
+  }
+
+  .roll-btn {
+    width: 55%;
+    font-size: 1.15rem;
+  }
+
+  /* -------------------------
+     TWO DICE
+     ------------------------- */
+
+  .result-counter-two {
+    width: 80%;
+  }
+
+  .wrapper-two {
+    gap: 45px;
+  }
+
+  /* -------------------------
+     HISTORY
+     ------------------------- */
+
+  .history-section {
+    margin-top: 15px;
+  }
+
+  .history-boxes,
+  .history-boxes-two {
+    padding: 10px 6px;
+  }
+}
+
+/* =========================================================
+   MOBILE PHONES
+   320px - 480px
+   ========================================================= */
+
+@media (max-width: 480px) {
+  main {
+    padding: 10px;
+  }
+
+  .game-section {
+    width: 100%;
+    margin: 20px auto;
+    padding: 20px 12px;
+    border-radius: 18px;
+    gap: 10px;
+  }
+
+  /* -------------------------
+     HEADER
+     ------------------------- */
+
+  .header-tag {
+    font-size: 2.4rem;
+    line-height: 1.05;
+  }
+
+  .header-container {
+    gap: 3px;
+  }
+
+  .header-container > span {
+    width: 55px;
+    height: 5px;
+  }
+
+  .second-text {
+    font-size: 0.78rem;
+    margin-top: 8px;
+    padding: 0 15px;
+  }
+
+  /* -------------------------
+     WELCOME SECTION
+     ------------------------- */
+
+  .dice-img {
+    width: 60%;
+    height: auto;
+    margin-top: -25px;
+    margin-bottom: -55px;
+  }
+
+  .play-btn {
+    width: 78%;
+    padding: 11px;
+    font-size: 1rem;
+  }
+
+  .feature-section {
+    width: 100%;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 15px;
+  }
+
+  .feature-card {
+    gap: 7px;
+  }
+
+  .feature-card > span {
+    padding: 8px;
+  }
+
+  .feature-card p {
+    font-size: 0.8rem;
+    line-height: 14px;
+  }
+
+  .feature-card p span {
+    font-size: 0.58rem;
+  }
+
+  /* -------------------------
+     GAME DICE
+     ------------------------- */
+
+  .dice-cube {
+    width: 60px;
+    height: 60px;
+    margin: 45px 0;
+  }
+
+  /* -------------------------
+     TWO DICE
+     ------------------------- */
+
+  .dice-wrap-two {
+    padding-top: 45px;
+  }
+
+  .wrapper-two {
+    gap: 28px;
+  }
+
+  .result-counter-two {
+    width: 94%;
+    padding: 7px 15px;
+  }
+
+  .result-num-two {
+    gap: 16px;
+  }
+
+  /* -------------------------
+     RESULT COUNTERS
+     ------------------------- */
+
+  .result-counter {
+    padding: 4px 20px;
+  }
+
+  .result-num,
+  .die-one,
+  .die-two,
+  .total-number {
+    font-size: 2.1rem;
+  }
+
+  .roll {
+    font-size: 1.15rem;
+  }
+
+  .die-section p,
+  .total-section p {
+    font-size: 0.85rem;
+  }
+
+  /* -------------------------
+     TOGGLE BUTTON
+     ------------------------- */
+
+  .dice-toggle-btn {
+    width: 44px;
+    height: 42px;
+    top: 12px;
+    right: 12px;
+  }
+
+  /* -------------------------
+     ROLL BUTTON
+     ------------------------- */
+
+  .roll-btn {
+    width: 78%;
+    padding: 11px;
+    font-size: 1rem;
+  }
+
+  /* -------------------------
+     HISTORY
+     ------------------------- */
+
+  .history-section {
+    width: 100%;
+    gap: 12px;
+    margin-top: 10px;
+  }
+
+  .history-text-box {
+    gap: 8px;
+    font-size: 14px;
+  }
+
+  .history-boxes,
+  .history-boxes-two {
+    gap: 8px;
+    padding: 8px 3px;
+  }
+
+  .history-item {
+    padding: 8px 15px;
+    font-size: 1.1rem;
+  }
+
+  .history-item-two {
+    padding: 7px 14px;
+  }
+
+  .history-dice-numbers {
+    gap: 14px;
+  }
+
+  .history-die-one,
+  .history-die-two {
+    font-size: 1.1rem;
+  }
+
+  .history-item-two p {
+    font-size: 0.7rem;
+  }
+}
+
+/* =========================================================
+   VERY SMALL PHONES
+   320px AND BELOW
+   ========================================================= */
+
+@media (max-width: 360px) {
+  main {
+    padding: 8px;
+  }
+
+  .game-section {
+    padding: 18px 8px;
+  }
+
+  /* -------------------------
+     HEADER
+     ------------------------- */
+
+  .header-tag {
+    font-size: 2rem;
+  }
+
+  .second-text {
+    font-size: 0.7rem;
+    padding: 0 10px;
+  }
+
+  /* -------------------------
+     WELCOME
+     ------------------------- */
+
+  .dice-img {
+    width: 65%;
+  }
+
+  .play-btn {
+    width: 88%;
+  }
+
+  .feature-section {
+    gap: 10px;
+  }
+
+  .feature-card p {
+    font-size: 0.7rem;
+  }
+
+  .feature-card p span {
+    font-size: 0.5rem;
+  }
+
+  /* -------------------------
+     DICE
+     ------------------------- */
+
+  .dice-cube {
+    width: 60px;
+    height: 60px;
+  }
+
+  /* -------------------------
+     TWO DICE
+     ------------------------- */
+
+  .wrapper-two {
+    gap: 18px;
+  }
+
+  .result-counter-two {
+    width: 98%;
+    padding: 6px 10px;
+  }
+
+  .result-num-two {
+    gap: 10px;
+  }
+
+  .die-one,
+  .die-two,
+  .total-number {
+    font-size: 1.75rem;
+  }
+
+  /* -------------------------
+     TOGGLE
+     ------------------------- */
+
+  .dice-toggle-btn {
+    width: 40px;
+    height: 38px;
+    top: 10px;
+    right: 10px;
+  }
+
+  /* -------------------------
+     ROLL
+     ------------------------- */
+
+  .roll-btn {
+    width: 88%;
+  }
+
+  /* -------------------------
+     HISTORY
+     ------------------------- */
+
+  .history-text-box {
+    font-size: 13px;
+  }
+
+  .history-item {
+    padding: 7px 13px;
+    font-size: 1rem;
+  }
+
+  .history-item-two {
+    padding: 6px 12px;
+  }
+}
+
+/* =========================================================
+   LANDSCAPE PHONES
+   Prevent the game from becoming unnecessarily tall
+   ========================================================= */
+
+@media (max-height: 500px) and (orientation: landscape) {
+  main {
+    min-height: auto;
+    padding: 20px 0;
+  }
+
+  .game-section {
+    margin: 20px auto;
+  }
+
+  .dice-img {
+    width: 25%;
+    margin-top: -20px;
+    margin-bottom: -40px;
+  }
+
+  .dice-cube {
+    margin: 25px 0;
+  }
+
+  .history-section {
+    margin-top: 10px;
+  }
+}
